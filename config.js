@@ -118,8 +118,12 @@ selalu menjaga
 dan menemanimu
 
 selamat bertambah usia
-sayang
-tahun ini milikmu ❤️
+sayangku
+
+I Love You
+
+Sayangku, Cintaku, Permaisuriku,
+Masyaallah Tabarakallah
 `,
 
 
