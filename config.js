@@ -155,7 +155,7 @@ tahun ini milikmu ❤️
       leadOfficial: "It’s officially your birthday, {name}.",   // first hour of the day
       leadToday: "It’s your birthday, {name}.",                 // later on the birthday
       leadDefault: "Happy birthday, {name}.",                   // any other time
-      line: "Every light in here is yours to turn on.",
+      line: "Cinta ku, Permaisuri, Masyaallah, Tabarakallah.",
       cordLabel: "Pull for the lights",
       cordAria: "Pull the cord to turn on the lights",
       cordHint: "(A tap works too.)",
